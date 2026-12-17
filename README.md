@@ -52,13 +52,13 @@ The project uses four datasets:
 
 ### Geographic Sales Analysis
 
-![Map Report](Screenshots/map report.png)
+![Map Report](Screenshots/map%20report.png)
 
 ### Quebec – Sales Analysis
 
-![Quebec Sales Analysis](Screenshots/Quebec Sales Analysis.png)
+![Quebec Sales Analysis](Screenshots/Quebec%20Sales%20Analysis.png)
 
 ### Alberta – Stock Analysis
 
-![Alberta Stock Analysis](Screenshots/Alberta Stock Analysis.png)
+![Alberta Stock Analysis](Screenshots/Alberta%20Stock%20Analysis.png)
 
