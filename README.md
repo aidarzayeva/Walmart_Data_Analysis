@@ -48,4 +48,17 @@ The project uses four datasets:
 - `Aida Rzayeva project Walmart.pbix` – Power BI report file
 - `Dataset/` – Source datasets used in the project
 
+## Dashboard Preview
+
+### Geographic Sales Analysis
+
+![Map Report](Screenshots/map report.png)
+
+### Quebec – Sales Analysis
+
+![Quebec Sales Analysis](Screenshots/Quebec Sales Analysis.png)
+
+### Alberta – Stock Analysis
+
+![Alberta Stock Analysis](Screenshots/Alberta Stock Analysis.png)
 
