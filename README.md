@@ -45,7 +45,7 @@ The project uses four datasets:
 
 ## Project Files
 
-- `Aida Rzayeva project Walmart.pbix` – Power BI report file
-- `Dataset/` – Source datasets used in the project
+- Aida Rzayeva project Walmart.pbix – Power BI report file
+- Dataset/ – Source datasets used in the project
 
 
